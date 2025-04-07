@@ -1,3 +1,6 @@
 ### Style Catalog Items
-Area Styles
+* Area Styles
+----
 area-has-contents-saved
+----
+
